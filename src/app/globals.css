@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2563eb;
+  --primary-foreground: #fff;
+  --surface: #f8fafc;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --primary: #3498db;
+  --primary-foreground: #fff;
+  --surface: #2f343a;
+  --muted: #64748b;
+  --border: #444;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 7xl;
+  margin: 0 auto;
+  padding: 4;
+  @apply sm:px-6 lg:px-8;
+}
+
+:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--primary-foreground), 0 0 0 4px var(--primary);
+}
